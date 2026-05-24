@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AndesTech Solutions | Tecnología Avanzada</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/section.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <header class="glass-nav">
+        <div class="logo-container">
+            <img src="../img/sin_lema.png" alt="Logo AndesTech" class="header-logo">
+            <span class="logo">AndesTech</span>
+        </div>
+        <nav>
+            <a href="#" onclick="showSection('inicio')">Inicio</a>
+            <a href="#" onclick="showSection('pilares')">Pilares</a>
+            <a href="#" onclick="showSection('diferencial')">Diferencial</a>
+            <a href="#" onclick="showSection('equipo')">Nosotros</a>
+            <a href="#" onclick="showSection('contacto')">Contacto</a>
+        </nav>
+    </header>
+
+    <main id="content-wrapper">
+        <section id="inicio" class="content-section active">
+            <h2>AndesTech Solutions S.R.L</h2>
+            <p class="slogan">“Tecnología que impulsa tu futuro”</p>
+            <p class="desc">Modernizamos y protegemos la infraestructura digital de organizaciones con flujos de información crítica en Bolivia.</p>
+            <br>
+            <h2>Quienes Somos?</h2>
+            <p class="desc">AndesTech Solutions S.R.L. es una empresa tecnológica boliviana que impulsa la transformación digital de organizaciones. Diseñamos redes empresariales, desarrollamos software a medida y protegemos la información crítica con soluciones avanzadas de ciberseguridad.</p>
+            <div class="mv-container">
+                <div class="mv-card">
+                    <h3>Nuestra Misión</h3>
+                    <p>Brindar soluciones tecnológicas integrales, innovadoras y personalizadas en ingeniería de redes, desarrollo de software y ciberseguridad avanzada para organizaciones que manejan flujos de información crítica y exigen alta disponibilidad.</p>
+                </div>
+                <div class="mv-card">
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser la empresa tecnológica de referencia y la más confiable de Bolivia en infraestructura y seguridad digital para el año 2030, reconocida nacionalmente por su excelencia técnica, integridad legal y continuidad del negocio.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pilares" class="content-section">
+            <h2>Nuestros 4 Pilares</h2>
+            <div class="grid-pilares">
+                <div class="pilar-card" onmouseenter="change3DObject('redes')">
+                    <h3>Redes y Conectividad</h3>
+                    <p>Diseñamos redes seguras y escalables: cableado estructurado, VLANs inteligentes y Wi-Fi empresarial confiable.</p>
+                </div>
+                <div class="pilar-card" onmouseenter="change3DObject('software')">
+                    <h3>Desarrollo de Software</h3>
+                    <p>Creamos software a tu medida: sistemas web, apps móviles y bases de datos optimizadas para tu negocio.</p>
+                </div>
+                <div class="pilar-card" onmouseenter="change3DObject('seguridad')">
+                    <h3>Ciberseguridad Avanzada</h3>
+                    <p>Protección total: monitoreo 24/7, firewalls inteligentes, auditorías de seguridad y VPN seguras</p>
+                </div>
+                <div class="pilar-card" onmouseenter="change3DObject('soporte')">
+                    <h3>Infraestructura Física</h3>
+                    <p>Infraestructura confiable: servidores, hosting, cámaras IP y sistemas de control de acceso integrados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="diferencial" class="content-section">
+            <h2>Seguridad desde el Diseño</h2>
+            <p>Cada red y software que entregamos está blindado y auditado por nuestro equipo de ciberseguridad. No dejamos espacio a vulnerabilidades.</p>
+            <div class="legal-badge">
+                <h4>Confianza Absoluta y Rigor Legal</h4>
+                <p>Cumplimos estrictamente con la normativa boliviana: contratos de confidencialidad (NDA), políticas de privacidad y alineación total a la Ley Nº 164 de Telecomunicaciones. Tu empresa siempre protegida y respaldada legalmente.</p>
+            </div>
+        </section>
+
+        <section id="equipo" class="content-section">
+            <h2>Nuestra Organización</h2>
+            <p>En AndesTech Solutions S.R.L. operamos bajo un modelo B2B, trabajando exclusivamente con organizaciones que manejan información crítica. Contamos con un equipo multidisciplinario de más de 60 profesionales altamente calificados en redes, software, ciberseguridad y gestión legal.</p>
+            <div class="valores-tags">
+                <span>Integridad</span>
+                <span>Confiabilidad</span>
+                <span>Innovación</span>
+                <span>Responsabilidad</span>
+                <span>Trabajo Colaborativo</span>
+            </div>
+        </section>
+
+        <section id="contacto" class="content-section">
+            <h2>Conéctate con AndesTech y Hablemos de tu proyecto</h2>
+            <p>Atendemos exclusivamente a organizaciones que requieren máxima seguridad y disponibilidad. Déjanos tus datos y agenda una auditoría gratuita.</p>
+            <div class="contacto-flex">
+                <div class="info-box">
+                    <p><strong>Sede Central:</strong> La Paz, Bolivia</p>
+                    <p><strong>Monitoreo:</strong> Operaciones SOC 24/7</p>
+                    <p><strong>Celular Corporativo:</strong> (591) 67538300</p>
+                    <p><strong>Correo Electrónico:</strong> AndesTech@gmail.com</p>
+                </div>
+                <form class="tech-form" onsubmit="event.preventDefault(); alert('Conexión establecida con éxito.');">
+                    <input type="text" placeholder="Organización / Empresa" required>
+                    <input type="email" placeholder="Correo Corporativo" required>
+                    <textarea placeholder="Requerimiento Tecnológico" rows="3" required></textarea>
+                    <button type="submit" class="btn-glow">Enviar Consulta</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="glass-footer">
+        <p>&copy; 2026 AndesTech Solutions S.R.L. | Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="/server.js"></script>
+</body>
+</html>

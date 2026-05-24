@@ -1,0 +1,59 @@
+/* --- HEADER / NAVEGACIÓN --- */
+.glass-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(11, 26, 48, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    z-index: 10;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;      /* Sigue manteniendo el logo y el texto centrados verticalmente al 100% */
+    justify-content: flex-start;
+    gap: 16px;                /* Aumentamos ligeramente a 16px para que respire mejor con el logo más grande */
+}
+
+/* Ajuste y escala de la imagen del logotipo (Más grande y con más presencia) */
+.header-logo {
+    height: 42px;             /* Subimos de 32px a 42px para que sea un poco más alto y ancho */
+    width: auto;              /* Mantiene la proporción original para que no se vea estirado ni deforme */
+    object-fit: contain;      
+    display: block;           
+}
+
+/* El texto de tu marca (se mantiene exactamente igual a tu diseño original) */
+.logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    background: linear-gradient(45deg, #ffffff, #00a8ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1;           /* Fuerza al texto a no heredar alturas raras y alinearse al logo */
+}
+
+/* Enlaces de Navegación */
+nav a {
+    color: #b0c4de;
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background: rgba(0, 168, 255, 0.2);
+    box-shadow: 0 0 15px rgba(0, 168, 255, 0.4);
+}
