@@ -38,3 +38,12 @@ body {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
 }
+
+/* --- ADAPTACIÓN RESPONSIVA PARA CELULARES --- */
+@media (max-width: 768px) {
+    #content-wrapper {
+        /* Reducimos el padding superior de 120px a 80px para que el contenido 
+           no empiece tan abajo en celulares y quepa todo en la pantalla */
+        padding: 80px 15px 100px 15px; 
+    }
+}

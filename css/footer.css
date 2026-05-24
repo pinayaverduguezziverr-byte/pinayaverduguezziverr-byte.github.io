@@ -14,3 +14,12 @@
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     z-index: 10;
 }
+
+/* --- ADAPTACIÓN PARA CELULARES --- */
+@media (max-width: 768px) {
+    .glass-footer {
+        padding: 10px 5px; /* Un poco más delgado en celular para que no robe pantalla */
+        font-size: 0.75rem; /* Letra ligeramente más pequeña para que no se corte en pantallas angostas */
+        background: rgba(11, 26, 48, 0.8); /* Un toque más opaco para que las letras se lean perfecto sobre el fondo */
+    }
+}

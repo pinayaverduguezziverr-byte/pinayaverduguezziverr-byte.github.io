@@ -190,3 +190,53 @@ h2 {
     line-height: 1.6;
     color: #b0c4de;
 }
+
+/* ==========================================================================
+   📱 ADAPTACIÓN RESPONSIVA EXCLUSIVA PARA MOVILES (MÁXIMO 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .content-section {
+        padding: 20px 15px; /* Reducimos el padding de 40px para ganar espacio horizontal */
+        margin-top: 20px;
+    }
+
+    h2 {
+        font-size: 1.8rem; /* Reducimos la escala para evitar cortes extraños en móviles */
+        margin-bottom: 15px;
+    }
+
+    .slogan {
+        font-size: 1.1rem; /* Slogan más equilibrado */
+    }
+
+    .desc {
+        font-size: 0.95rem; /* Texto de descripción más legible en pantallas chicas */
+        line-height: 1.6;
+    }
+
+    /* Forzamos a que el Formulario de contacto y su caja de info se pongan verticales */
+    .contacto-flex {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .tech-form {
+        min-width: 100%; /* El formulario toma todo el ancho disponible */
+    }
+
+    .info-box {
+        min-width: 100%;
+        text-align: center; /* Centramos el texto de contacto para que estéticamente se vea mejor */
+    }
+    
+    /* Pequeño ajuste a las etiquetas de valores para que se distribuyan bien */
+    .valores-tags {
+        justify-content: center;
+        gap: 8px;
+    }
+    
+    .valores-tags span {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+}

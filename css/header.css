@@ -57,3 +57,28 @@ nav a:hover {
     background: rgba(0, 168, 255, 0.2);
     box-shadow: 0 0 15px rgba(0, 168, 255, 0.4);
 }
+
+/* --- ADAPTACIÓN RESPONSIVA PARA CELULARES --- */
+@media (max-width: 768px) {
+    .glass-nav {
+        padding: 12px 20px; /* Reducimos el espacio a los lados para que quepa todo */
+        background: rgba(11, 26, 48, 0.75); /* Un poco más de opacidad para mejorar lectura */
+    }
+
+    .header-logo {
+        height: 30px; /* Escalamos el logo a un tamaño más prudente para pantallas chicas */
+    }
+
+    .logo {
+        font-size: 1.2rem; /* Achicamos el texto del logo para evitar que ocupe todo el ancho */
+        letter-spacing: 1px;
+    }
+
+    /* Manejo de los enlaces en móviles: 
+       Para que no rompan tu diseño de lado, quitamos los márgenes gigantes */
+    nav a {
+        margin-left: 10px;
+        padding: 6px 10px;
+        font-size: 0.85rem;
+    }
+}
